@@ -1,7 +1,7 @@
 {
     "manifest_version": 2,
     "name": "Gocomics Depaywall",
-    "version": "3.0",
+    "version": "3.1",
   
     "description": "Bypasses the Gocomics paywall.",
 
